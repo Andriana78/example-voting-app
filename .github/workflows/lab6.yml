@@ -42,7 +42,7 @@ jobs:
           docker tag ${{ secrets.ACR_LOGIN_SERVER }}/voting-app-worker:${{ github.sha }} ${{ secrets.ACR_LOGIN_SERVER }}/voting-app-worker:latest
           docker push ${{ secrets.ACR_LOGIN_SERVER }}/voting-app-worker:latest
 
- deploy-to-vm:
+  deploy-to-vm:
     name: Deploy with Docker Compose on Azure VM
     runs-on: ubuntu-latest
     needs: build-and-push
