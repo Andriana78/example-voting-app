@@ -1,4 +1,3 @@
-
 name: Build to ACR and Deploy to Azure VM
 
 on:
